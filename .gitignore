@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Python & backend runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+backend/nltk_data/
+backend/data/*.db
+backend/data/*.db-shm
+backend/data/*.db-wal
+backend/data/*.pkl
+backend/data/*.jsonl
+backend/data/*.npz
+backend/data/hf_cache/
+backend/data/global_models/
+backend/data/workspaces/
+!backend/data/.gitkeep
+
+# Flutter & IDE artifacts
+feedback_intelligence_frontend/build/
+feedback_intelligence_frontend/.dart_tool/
+feedback_intelligence_frontend/.flutter-plugins-dependencies
+feedback_intelligence_frontend/.idea/
+feedback_intelligence_frontend/*.iml
+.DS_Store
+Thumbs.db
